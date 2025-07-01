@@ -1,2 +1,2 @@
 
-[강화 학습과 최신 응용.pptx](https://github.com/user-attachments/files/20965115/default.pptx)
+[Reinforcement Learning and Recent Applications.pptx](https://github.com/user-attachments/files/20992000/Reinforcement.Learning.and.Recent.Applications.pptx)
